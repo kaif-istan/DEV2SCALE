@@ -17,7 +17,7 @@ const Footer = ({ theme }) => {
                 viewport={{once: true}}
                 
                 className="space-y-5 text-sm text-gray-700 dark:text-gray-400">
-                    <img src={theme === 'dark' ? assets.logo_dark : assets.logo} className="w-32 sm:w-44" alt="" />
+                    <img src={theme === 'dark' ? assets.darkpng : assets.lightpng} className="w-32 sm:w-44" alt="" />
                     <p className="max-w-md">From strategy to execution, we craft digital solutions that move your business forward.</p>
 
                     <ul className="flex gap-8">
@@ -47,7 +47,7 @@ const Footer = ({ theme }) => {
             
             className="pb-6 text-sm text-gray-500 flex justify-center sm:justify-between gap-4 flex-wrap">
                 <p>
-                    Copyright 2025 © Agency.ai - All rights reserved.
+                    Copyright 2025 © Dev2Scale - All rights reserved.
                 </p>
                 <div className="flex items-center justify-between gap-4">
                     <img src={assets.facebook_icon} alt="" />
