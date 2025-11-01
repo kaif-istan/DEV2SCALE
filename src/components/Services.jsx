@@ -6,26 +6,37 @@ import { motion } from "motion/react";
 const Services = () => {
   const servicesData = [
     {
-      title: "Advertising",
+      title: "Full-Stack Web Development",
       description:
-        "We turn bold ideas into powerful digital solution that connect, engage...",
-      icon: assets.ads_icon,
-    },
-    {
-      title: "Content marketing",
-      description: "We help you execute your plan and deliver results.",
-      icon: assets.marketing_icon,
-    },
-    {
-      title: "Content writing",
-      description:
-        "We help you create a marketing strategy that drives results.",
+        "We build fast, scalable, and modern web applications — from backend architecture to stunning front-end experiences that drive results.",
       icon: assets.content_icon,
     },
     {
-      title: "Social media",
+      title: "E-commerce Development",
       description:
-        "We help you build a strong social media presence and engage with your audience.",
+        "We create high-converting e-commerce stores on Shopify and custom platforms — built to boost sales, performance, and brand experience.",
+      icon: assets.ads_icon,
+    },
+    {
+      title: "Performance Marketing",
+      description:
+        "We drive D2C growth with data-backed performance marketing — turning ad spend into measurable sales and loyal customers.",
+      icon: assets.ads_icon,
+    },
+    {
+      title: "SEO & Content Marketing",
+      description: "We help brands rank higher and grow organically through smart SEO strategies and engaging, conversion-focused content.",
+      icon: assets.marketing_icon,
+    },
+    {
+      title: "Automation & AI Features",
+      description: "We streamline your workflows and boost efficiency by integrating custom automation and AI-powered solutions tailored to your business and task needs.",
+      icon: assets.marketing_icon,
+    },
+    {
+      title: "Maintenance & Growth Retainers",
+      description:
+        "We provide ongoing support, optimization, and strategy to ensure your website and campaigns keep performing, scaling, and growing month after month.",
       icon: assets.social_icon,
     },
   ];

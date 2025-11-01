@@ -4,19 +4,19 @@ import { motion } from "motion/react"
 const OurWork = () => {
     const workData = [
         {
-            title: 'Mobile app marketing',
-            description: 'We turn bold ideas into powerful digital solutions that connect, engage...',
-            image: assets.work_mobile_app
+            title: 'E-Commerce Website',
+            description: 'A full-featured online shopping platform with product listings, secure payments, and real-time order tracking for a seamless buying experience.',
+            image: assets.e_com
         },
         {
             title: 'Dashboard management',
-            description: 'We help you execute your plan and deliver results.',
-            image: assets.work_dashboard_management
+            description: 'An interactive admin dashboard with analytics, user management, and real-time insights to help businesses monitor performance and make data-driven decisions.',
+            image: assets.dash
         },
         {
-            title: 'Fitness app promotion',
-            description: 'We help you create a marketing strategy that drives results.',
-            image: assets.work_fitness_app
+            title: 'Shopify Store',
+            description: 'A customized Shopify storefront with optimized product pages, secure checkout, and responsive design to enhance user experience and boost online sales.',
+            image: assets.shopify_photo
         },
     ]
     return (
@@ -37,7 +37,7 @@ const OurWork = () => {
                             transition={{ duration: 0.5, delay: index * 0.2 }}
                             viewport={{ once: true }}
                             key={index} className="hover:scale-102 duration-500 transition-all cursor-pointer">
-                            <img src={work.image} alt={work.title} className="w-full rounded-xl" />
+                            <img src={work.image} alt={work.title} className="w-full rounded-xl h-60" />
                             <h3 className="mt-3 mb-2 text-lg font-semibold">{work.title}</h3>
                             <p className="text-sm opacity-60 w-5/6">{work.description}</p>
                         </motion.div>

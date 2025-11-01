@@ -13,13 +13,13 @@ const TrustedBy = () => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
         viewport={{ once: true }}
-        className="font-semibold">Trusted by leading companies</motion.h3>
+        className="font-semibold">Partnered with leading companies</motion.h3>
       <motion.div
       initial="hidden"
       whileInView="visible"
       transition={{ staggerChildren: 0.1 }}
       viewport={{ once: true }}
-      className="flex items-center justify-center flex-wrap gap-10 m-4">
+      className="flex items-center justify-center flex-wrap gap-20 m-4">
         {company_logos.map((logo, index) => (
           <motion.img
           variants={{
@@ -29,7 +29,7 @@ const TrustedBy = () => {
             key={index}
             src={logo}
             alt=""
-            className="max-h-5 sm:max-h-6 dark:drop-shadow-xl"
+            className="max-h-20 sm:max-h-20 dark:drop-shadow-xl"
           />
         ))}
       </motion.div>
